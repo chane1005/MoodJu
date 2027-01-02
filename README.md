@@ -9,6 +9,7 @@
 > *"Catching the feelings left unspoken."*
 >
 > **MoodJu** is a gamified pre-counseling emotion tracking and virtual pet companion mobile application powered by Cognitive Behavioral Therapy (CBT), VAD (Valence-Arousal-Dominance) sentiment analysis, and hybrid LLMs—designed to help young adults organize their emotions and prepare for their first therapy session.
+> 
 > **Demo Video:** [Watch the MoodJu Demo](https://drive.google.com/file/d/1DNNuJyEgZix7wZWui3Y52nyu9qmJmjrH/view?usp=sharing)
 
 ---
