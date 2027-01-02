@@ -1,10 +1,12 @@
-# MoodJu (萌橘)
+# MoodJu
 
 <p align="center">
   <img src="images/app_logo.PNG" alt="MoodJu Logo" width="220" />
 </p>
 
 ### An AI-Powered System for Pre-Counseling Emotional Preparation and Virtual Companionship
+
+> **Demo Video:** [Watch the Group 5 MengWuHui Walkthrough](https://drive.google.com/file/d/1DNNuJyEgZix7wZWui3Y52nyu9qmJmjrH/view?usp=sharing)
 
 > *"Catching the feelings left unspoken."*
 >
