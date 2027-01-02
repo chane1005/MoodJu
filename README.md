@@ -6,7 +6,7 @@
 
 ### An AI-Powered System for Pre-Counseling Emotional Preparation and Virtual Companionship
 
-> **Demo Video:** [Watch the Group 5 MengWuHui Walkthrough](https://drive.google.com/file/d/1DNNuJyEgZix7wZWui3Y52nyu9qmJmjrH/view?usp=sharing)
+> **Demo Video:** [Watch the MoodJu Demo](https://drive.google.com/file/d/1DNNuJyEgZix7wZWui3Y52nyu9qmJmjrH/view?usp=sharing)
 
 > *"Catching the feelings left unspoken."*
 >
